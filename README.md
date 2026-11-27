@@ -51,9 +51,44 @@ and printed and assembled it
 all the electrorics remained the same 
 ![image](media\photos\IMG20261123234538.jpg)
 this was all , but i had to resolder and failed misurably 
-![lapse](https://lapse.hackclub.com/timelapse/pohwAjjofp9s)
+[lapse](https://lapse.hackclub.com/timelapse/pohwAjjofp9s)
 and while soldering i knocked off a few resistors and the pads were small and my soldering iron didnt heat up properly so it was a big mess 
 ![image](media\photos\IMG20261124024440.jpg)
 and like the resistors side to side and in my effort to solder them back i merged all the pads and the board is effictively dead XP(dead emogi not XP ) 
 ![image](media\photos\dead res.png)
+then i had to make some changes and make a hat , first i removed the charging board from my old project 
+[lapse](https://lapse.hackclub.com/timelapse/NOY_SiSL0NGK)
+then i made the new hat 
+[lapse](https://lapse.hackclub.com/timelapse/au9QLn1uInzu)
+and the place where i can put the usb port broke so i had to do it again 
+[lapse](https://lapse.hackclub.com/timelapse/BodhSowjKcCj)
+and assembled it and i looked like a prototype but it worked 
+![alt text](media\photos\IMG20261124035734.jpg)
+and it was good enough but not finished so i had redisign once more , heres me doing a tear down 
+[lapse](https://lapse.hackclub.com/timelapse/xjB_1Kk8ocSM)
+and redisgn 
+[lapse](https://lapse.hackclub.com/timelapse/s10Q6Cqr5Y3N)
+and then came the final assembly 
+[lapse](https://lapse.hackclub.com/timelapse/GVwVN45t4aXp)
+and i was finnaly done ! 
 
+---
+
+## Bom 
+
+| Item | Qty | Cost (USD) |
+| --- | --- | --- |
+| PLA filament (1 kg spool) | 1 | ~$6.32 |
+| Tp4056 | 1 | ~$0.16|
+| Usb c breakout | 1 | ~$0.19 |
+
+total cost is $6.67 
+
+--- 
+
+## gallary 
+
+![alt text](gallary\IMG20261127230539.jpg)
+![alt text](gallary\IMG20261127230546.jpg)
+
+---
