@@ -34,13 +34,55 @@ Spoiler: it worked and the camera turned on!
 
 ## How to build one
 
-Step-by-step with photos: **[GUIDE.md](GUIDE.md)**
+Full step-by-step: **[GUIDE.md](GUIDE.md)**
 
-1. Print [`3d models/main/main.stl`](3d%20models/main/main.stl) in PLA — 0.2 mm layer height, 15% infill, tree supports (Bambu Studio / Bambu Lab A1).
-2. Solder the USB-C breakout to the TP4056: VBUS → IN+, GND → IN−.
-3. Solder TP4056 BAT+ and BAT− to the two contact springs.
-4. Put the springs in the cradle and close it up with the top hat, back face plate and rod.
-5. Plug in USB-C. Charge on a non-flammable surface and keep an eye on it — it's a lithium cell.
+### 1. Print the parts
+
+PLA, 0.2 mm layer height, 15% infill, tree supports (Bambu Studio, Bambu Lab A1). [`3d models/main/main.stl`](3d%20models/main/main.stl), or the parts in `3d models/parts/`.
+
+![Printed parts](media/guide/01-printed-parts.jpg)
+
+### 2. Make the contact springs
+
+Two springs from the dead charger in the `rod` holder, taped with kapton, one wire soldered to each.
+
+![Contact springs](media/guide/02-contact-springs.jpg)
+
+### 3. Put the springs in the body
+
+Seat the holder so the springs poke into the battery tray, feed the wires through the holes at the back.
+
+![Springs in the body](media/guide/03-springs-in-body.jpg)
+
+### 4. Route the wires
+
+Pull the wires through the channel into the electronics bay.
+
+![Wires out](media/guide/04-wires-out.jpg)
+![Wires routed](media/guide/05-wires-routed.jpg)
+
+### 5. Wire the electronics
+
+USB-C breakout VBUS → TP4056 IN+, GND → IN−. TP4056 BAT+ and BAT− → the two spring wires. Plug in USB-C: the LED should light up.
+
+![Electronics wired](media/guide/06-electronics.jpg)
+
+### 6. Fit the board in the top hat
+
+TP4056 in the electronics bay, USB-C breakout in its slot, close it up.
+
+![Board in the top hat](media/guide/07-board-in-top-hat.jpg)
+![Top hat on](media/guide/08-top-hat.jpg)
+
+### 7. Screw it shut
+
+![Screw](media/guide/09-screw.jpg)
+
+### 8. Done
+
+Drop the battery in and plug in USB-C. Charge awake on a non-flammable surface — it's a lithium cell.
+
+![Finished charger](media/guide/10-finished.jpg)
 
 ## BOM
 

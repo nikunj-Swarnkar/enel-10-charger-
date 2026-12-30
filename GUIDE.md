@@ -55,7 +55,7 @@ Put the TP4056 in the electronics bay, sit the USB-C breakout in its slot, and c
 
 ![Screw](media/guide/09-screw.jpg)
 
-The small screw holds the top hat to the body. Mine came from the old charger.
+The small screw holds the top hat to the body.
 
 ## 8. Done!
 
