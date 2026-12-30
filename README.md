@@ -12,7 +12,7 @@ A 3D printed USB-C cradle charger for the Nikon EN-EL10 battery.
 
 It's a replacement charger for the EN-EL10 battery in my family's old point-and-shoot camera. The battery slides into the 3D printed cradle, two springs from the dead original charger press against the battery tabs, and a TP4056 charging module with a USB-C port on the side does the charging.
 
-Everything needed to build one is in this repo: the Fusion 360 + STL files in `3d models/`, the [BOM](bom.csv) with buy links, and the print settings below.
+Everything needed to build one is in this repo: the Fusion 360 + STL files in `3d models/`, the [BOM](bom.csv) with buy links, the [build guide](GUIDE.md) with photos, and the print settings below.
 
 ## Why I built it
 
@@ -33,6 +33,8 @@ Spoiler: it worked and the camera turned on!
 ![First sketch](media/illistration/illitration%202%20.png)
 
 ## How to build one
+
+Step-by-step with photos: **[GUIDE.md](GUIDE.md)**
 
 1. Print [`3d models/main/main.stl`](3d%20models/main/main.stl) in PLA — 0.2 mm layer height, 15% infill, tree supports (Bambu Studio / Bambu Lab A1).
 2. Solder the USB-C breakout to the TP4056: VBUS → IN+, GND → IN−.
