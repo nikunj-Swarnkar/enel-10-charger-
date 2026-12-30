@@ -1,5 +1,6 @@
-Item,Qty,Unit Cost (USD),Total Cost (USD),Notes
-PLA filament (1 kg spool),1,6.32,6.32,Whole 1 kg spool - print uses roughly 30 g
-TP4056 charging module,1,0.16,0.16,Type-C TP4056 charger board
-USB-C breakout,1,0.19,0.19,Charging port
-TOTAL,,,6.67,
+Item,Qty,Unit Cost (USD),Total Cost (USD),Notes,Link
+PLA filament (1 kg spool),1,6.32,6.32,Whole 1 kg spool - print uses roughly 30 g,https://india.numakers.com/products/pla
+TP4056 charging module,1,0.16,0.16,Type-C TP4056 charger board,https://makerbazar.in/products/tp4056-1a-li-ion-lithium-battery-charging-module
+USB-C breakout,1,0.19,0.19,Charging port,https://makerbazar.in/products/type-c-usb-female-to-dip-pcb-breakout-board
+Contact springs (salvaged),2,0,0,From the dead original charger,
+TOTAL,,,6.67,,
